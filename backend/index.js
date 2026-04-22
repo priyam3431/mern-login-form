@@ -6,7 +6,7 @@ const cors=require('cors');
 const AuthRouter =require('./routes/AuthRouter');
 
 require('./models/db');
-const ProductRouter = require('./Routes/ProductRouter');
+const ProductRouter = require('./routes/ProductRouter');
 
 
 const PORT =process.env.PORT || 8080;
