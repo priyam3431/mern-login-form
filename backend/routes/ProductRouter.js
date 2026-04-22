@@ -1,4 +1,4 @@
-const ensureAuthenticated = require('../Middlewares/Auth');
+const ensureAuthenticated = require('../middlewares/Auth');
 
 const router = require('express').Router();
 
